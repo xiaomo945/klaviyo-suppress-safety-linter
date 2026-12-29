@@ -2,7 +2,7 @@
   "name": "klaviyo-suppress-safety-linter",
   "displayName": "Klaviyo Suppress Safety & Tier-Cut CSV Linter",
   "description": "Free local linter to safely audit Klaviyo active-profile CSV exports before suppression, protect recent buyers, flag Apple MPP opens, and estimate monthly tier savings.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {

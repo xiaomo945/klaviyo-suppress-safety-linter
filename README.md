@@ -2,6 +2,8 @@
 
 ![Klaviyo Suppress Safety & Tier-Cut CSV Linter](docs/klaviyo-suppress-linter-readme-1200x627.png)
 
+![Klaviyo Bill Cutter & Suppress Safety 30s Demo](media/demo-30s.gif)
+
 > **Install in VS Code (1-click):** [Klaviyo Suppress Safety & Tier-Cut CSV Linter on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.klaviyo-suppress-safety-linter) (`ext install flyinghippo.klaviyo-suppress-safety-linter`)
 
 Audit Klaviyo active-profile CSV exports locally inside VS Code and Open VSX before running bulk suppressions. Zero data leaves your machine.
