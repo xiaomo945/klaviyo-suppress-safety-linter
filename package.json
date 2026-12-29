@@ -1,0 +1,49 @@
+{
+  "name": "klaviyo-suppress-safety-linter",
+  "displayName": "Klaviyo Suppress Safety & Tier-Cut CSV Linter",
+  "description": "Free local linter to safely audit Klaviyo active-profile CSV exports before suppression, protect recent buyers, flag Apple MPP opens, and estimate monthly tier savings.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/klaviyo-suppress-safety-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=openvsx&utm_medium=ext&utm_campaign=klaviyo_suppress_2027",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["klaviyo", "email suppression", "active profiles", "shopify", "ecommerce", "billing tier", "apple mpp", "csv linter"],
+  "activationEvents": [
+    "onCommand:klaviyoSuppress.scanCsv",
+    "onCommand:klaviyoSuppress.exportSuppressCsv",
+    "onCommand:klaviyoSuppress.exportReport",
+    "onCommand:klaviyoSuppress.openWebTool",
+    "onCommand:klaviyoSuppress.openUpgrade",
+    "onCommand:klaviyoSuppress.copyExpenseNote",
+    "onView:klaviyoSuppressView",
+    "workspaceContains:**/*klaviyo*.csv",
+    "onLanguage:csv"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/klaviyo.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "klaviyo-suppress-safety-linter", "title": "Klaviyo Suppress Guard", "icon": "media/sidebar-icon.svg" }]
+    },
+    "views": {
+      "klaviyo-suppress-safety-linter": [{ "id": "klaviyoSuppressView", "name": "Profile Safety Audit" }]
+    },
+    "commands": [
+      { "command": "klaviyoSuppress.scanCsv", "title": "Klaviyo Suppress Guard: Audit CSV Locally (Zero Upload)" },
+      { "command": "klaviyoSuppress.exportSuppressCsv", "title": "Klaviyo Suppress Guard: Export Safe Suppression CSV" },
+      { "command": "klaviyoSuppress.exportReport", "title": "Klaviyo Suppress Guard: Export Tier-Savings Audit Report" },
+      { "command": "klaviyoSuppress.openWebTool", "title": "Klaviyo Suppress Guard: Open Interactive Web Calculator" },
+      { "command": "klaviyoSuppress.openUpgrade", "title": "Klaviyo Suppress Guard: Unlock $9 30d Solo or $49 90d Team Pass" },
+      { "command": "klaviyoSuppress.copyExpenseNote", "title": "Klaviyo Suppress Guard: Copy Manager Expense Note (PDF/VAT Receipt)" }
+    ]
+  }
+}
