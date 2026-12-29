@@ -1,5 +1,9 @@
 # Klaviyo Suppress Safety & Tier-Cut CSV Linter
 
+![Klaviyo Suppress Safety & Tier-Cut CSV Linter](docs/klaviyo-suppress-linter-readme-1200x627.png)
+
+> **Install in VS Code (1-click):** [Klaviyo Suppress Safety & Tier-Cut CSV Linter on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.klaviyo-suppress-safety-linter) (`ext install flyinghippo.klaviyo-suppress-safety-linter`)
+
 Audit Klaviyo active-profile CSV exports locally inside VS Code and Open VSX before running bulk suppressions. Zero data leaves your machine.
 
 ## What It Checks Locally ($0)
@@ -12,7 +16,7 @@ Audit Klaviyo active-profile CSV exports locally inside VS Code and Open VSX bef
 > Disclaimer: Not affiliated with or endorsed by Klaviyo. Pricing tiers are conservative approximations; verify current rates and manually downgrade your plan in Klaviyo billing settings after suppressing contacts.
 
 ## Companion Web Tool & Optional Hosted Compliance Suite
-- Interactive Web Calculator: [Klaviyo Bill Cutter](https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=openvsx&utm_medium=readme&utm_campaign=klaviyo_suppress_2027)
+- Interactive Web Calculator: [Klaviyo Bill Cutter](https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=github&utm_medium=readme&utm_campaign=klaviyo_suppress_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
   - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
   - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
