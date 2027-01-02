@@ -1,5 +1,7 @@
 # Klaviyo Suppress Safety & Tier-Cut CSV Linter
 
+> **Free Local Preflight** (CSV stays on disk) | **[Free Browser Score + Web Calculator](https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=github&utm_medium=readme_top&utm_campaign=klaviyo_suppress_2027)** | **[$9 30d Hosted MCP Solo (1,000 calls)](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)** · **[$49 90d Team Pass (5 devs, 15,000 calls)](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)** (one-time, zero auto-renew, shared across 5 Track B gateways; excludes `eu-trade-api.tryouraitools.com`) · **[Claim API Key](https://us-compliance-api.tryouraitools.com/claim)**
+
 ![Klaviyo Suppress Safety & Tier-Cut CSV Linter](docs/klaviyo-suppress-linter-readme-1200x627.png)
 
 ![Klaviyo Bill Cutter & Suppress Safety 30s Demo](media/demo-30s.gif)
@@ -25,9 +27,9 @@ Audit Klaviyo active-profile CSV exports locally inside VS Code and Open VSX bef
 ## Companion Web Tool & Optional Hosted Compliance Suite
 - Interactive Web Calculator: [Klaviyo Bill Cutter](https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=github&utm_medium=readme&utm_campaign=klaviyo_suppress_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
-  - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
-  - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
-  - **Claim Key & mcp.json**: `https://us-compliance-api.tryouraitools.com/claim`
+  - **30-Day Solo Pass ($9 one-time, zero auto-renew)**: [Get $9 30d Solo Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
+  - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls, zero auto-renew)**: [Get $49 90d Team Pass](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)
+  - **Claim Key & mcp.json**: [us-compliance-api.tryouraitools.com/claim](https://us-compliance-api.tryouraitools.com/claim)
 
 ## Feedback & Reviews
 

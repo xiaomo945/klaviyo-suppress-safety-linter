@@ -8,7 +8,7 @@ const core = require('./klaviyoCore');
 const SOLO_PASS_9_URL = 'https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx';
 const TEAM_PASS_49_URL = 'https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce';
 const CLAIM_URL = 'https://us-compliance-api.tryouraitools.com/claim';
-const WEB_TOOL_URL = 'https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=vscode&utm_medium=ext&utm_campaign=klaviyo_suppress_2027';
+const WEB_TOOL_URL = 'https://tryouraitools.com/tools/klaviyo-bill-cutter/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=klaviyo_suppress_2027';
 
 const EXPENSE_NOTE = [
   'Quick ops savings request: I am using Klaviyo Suppress Safety Linter locally to audit our active-profile CSV exports before suppressing contacts (protecting recent buyers, flagging Apple MPP open-only profiles, and isolating disposable/typo/bounced emails).',
@@ -23,6 +23,7 @@ let lastResult = null;
 let lastSourceFile = '';
 let treeProvider = null;
 let diagnostics = null;
+let promptedUpgrade = false;
 
 function buildSummaryLines(res, filePath) {
   const s = res.summary;
@@ -132,9 +133,16 @@ function activate(context) {
       applyDiagnostics(uri, lastResult);
       treeProvider.refresh();
       const s = lastResult.summary;
-      vscode.window.showInformationMessage(
-        `Klaviyo Audit: ${s.total} profiles | ${s.suppressCount} safe suppress | ${s.protectedBuyers} buyers protected | est. save ~$${s.savingsMonthlyUsd}/mo.`
-      );
+      const msg = `Klaviyo Audit: ${s.total} profiles | ${s.suppressCount} safe suppress | ${s.protectedBuyers} buyers protected | est. save ~$${s.savingsMonthlyUsd}/mo.`;
+      if ((s.suppressCount > 0 || s.mppReview > 0) && !promptedUpgrade) {
+        promptedUpgrade = true;
+        const pick = await vscode.window.showInformationMessage(msg, 'Browser Free Score', 'Get $9 Solo (30d)', 'Get $49 Team (90d)');
+        if (pick === 'Browser Free Score') vscode.env.openExternal(vscode.Uri.parse(WEB_TOOL_URL));
+        else if (pick === 'Get $9 Solo (30d)') vscode.env.openExternal(vscode.Uri.parse(SOLO_PASS_9_URL));
+        else if (pick === 'Get $49 Team (90d)') vscode.env.openExternal(vscode.Uri.parse(TEAM_PASS_49_URL));
+      } else {
+        vscode.window.showInformationMessage(msg);
+      }
     }),
     vscode.commands.registerCommand('klaviyoSuppress.exportSuppressCsv', async () => {
       if (!lastResult) {
